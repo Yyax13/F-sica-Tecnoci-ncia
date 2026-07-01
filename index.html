@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Óptica e Deficiências Visuais</title>
+    <style>
+        :root {
+            --azul: #1f4e79;
+            --azul-claro: #5c8fbf;
+            --creme: #f8f2e8;
+            --texto: #233142;
+            --sombra: rgba(31, 78, 121, 0.18);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #eef5ff 0%, #fef7ef 100%);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 24px;
+            align-items: center;
+            background: white;
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 16px 40px var(--sombra);
+            margin-top: 16px;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            background: #dcecff;
+            color: var(--azul);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3 {
+            line-height: 1.2;
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            margin: 12px 0;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: #4f5b6b;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 12px 20px;
+            background: var(--azul);
+            color: white;
+            text-decoration: none;
+            border-radius: 999px;
+            font-weight: 600;
+            transition: transform 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            background: linear-gradient(145deg, #e8f2ff, #fff2e3);
+            border-radius: 20px;
+            padding: 16px;
+        }
+
+        .hero-image svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        main {
+            margin-top: 28px;
+        }
+
+        .intro {
+            background: rgba(255,255,255,0.8);
+            border-left: 5px solid var(--azul-claro);
+            padding: 20px 24px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+
+        .posts {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .card img,
+        .card svg {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 16px 18px 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+            color: var(--azul);
+        }
+
+        .highlight {
+            margin-top: 28px;
+            background: var(--azul);
+            color: white;
+            border-radius: 20px;
+            padding: 24px;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 18px;
+        }
+
+        .highlight ul {
+            margin: 8px 0 0 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 0 40px;
+            color: #61707f;
+        }
+
+        @media (max-width: 900px) {
+            .hero,
+            .highlight {
+                grid-template-columns: 1fr;
+            }
+
+            .posts {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div>
+                <span class="eyebrow">Blog • Óptica e inclusão</span>
+                <h1>Visão, tecnologia e acessibilidade em um só olhar</h1>
+                <p>A óptica vai além das lentes: ela transforma a rotina, amplia a autonomia e aproxima pessoas com deficiências visuais de um mundo mais acolhedor e acessível.</p>
+                <a class="btn" href="#artigos">Explorar histórias</a>
+            </div>
+            <div class="hero-image" aria-label="Ilustração de olhos e lentes">
+                <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="30" y="40" width="340" height="240" rx="24" fill="#ffffff"/>
+                    <circle cx="150" cy="140" r="58" fill="#dfefff"/>
+                    <circle cx="250" cy="140" r="58" fill="#dfefff"/>
+                    <circle cx="150" cy="140" r="38" fill="#1f4e79"/>
+                    <circle cx="250" cy="140" r="38" fill="#1f4e79"/>
+                    <circle cx="150" cy="140" r="16" fill="#10253d"/>
+                    <circle cx="250" cy="140" r="16" fill="#10253d"/>
+                    <path d="M92 142c18-48 53-78 104-78s86 30 104 78" stroke="#1f4e79" stroke-width="10" stroke-linecap="round" fill="none"/>
+                    <path d="M92 142c18 48 53 78 104 78s86-30 104-78" stroke="#5c8fbf" stroke-width="10" stroke-linecap="round" fill="none"/>
+                    <rect x="120" y="220" width="160" height="18" rx="9" fill="#f1b36b"/>
+                    <rect x="250" y="95" width="70" height="20" rx="10" fill="#1f4e79"/>
+                    <rect x="80" y="95" width="70" height="20" rx="10" fill="#5c8fbf"/>
+                </svg>
+            </div>
+        </header>
+
+        <main id="artigos">
+            <section class="intro">
+                <h2>Por que este tema merece atenção?</h2>
+                <p>Quando falamos de óptica, pensamos em lentes e correção visual, mas a verdadeira potência dessa ciência está em oferecer mais qualidade de vida, autonomia e inclusão para quem enxerga de formas diferentes.</p>
+            </section>
+
+            <section class="posts">
+                <article class="card">
+                    <svg viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="180" fill="#eef5ff"/>
+                        <circle cx="100" cy="90" r="48" fill="#d7ebff"/>
+                        <circle cx="200" cy="90" r="48" fill="#d7ebff"/>
+                        <circle cx="100" cy="90" r="24" fill="#1f4e79"/>
+                        <circle cx="200" cy="90" r="24" fill="#1f4e79"/>
+                        <rect x="70" y="142" width="160" height="14" rx="7" fill="#f0b36a"/>
+                    </svg>
+                    <div class="card-content">
+                        <h3>O papel da óptica na vida cotidiana</h3>
+                        <p>Desde a leitura até a locomoção, a correção visual adequada ajuda a reduzir esforço, melhora o conforto e favorece a segurança no dia a dia.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <svg viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="180" fill="#fff4e8"/>
+                        <rect x="50" y="60" width="200" height="90" rx="16" fill="#ffffff"/>
+                        <rect x="74" y="82" width="60" height="44" rx="8" fill="#5c8fbf"/>
+                        <rect x="150" y="82" width="78" height="44" rx="8" fill="#1f4e79"/>
+                        <circle cx="112" cy="104" r="10" fill="#fff"/>
+                        <circle cx="189" cy="104" r="10" fill="#fff"/>
+                    </svg>
+                    <div class="card-content">
+                        <h3>Tecnologias assistivas que promovem autonomia</h3>
+                        <p>Apps leitores de tela, lupas digitais, softwares de contraste e materiais em alto relevo são exemplos de ferramentas que transformam a inclusão em prática.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <svg viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="180" fill="#f7f3eb"/>
+                        <path d="M70 126c20-58 56-88 90-88s70 30 90 88" fill="#dcecff"/>
+                        <circle cx="112" cy="90" r="20" fill="#1f4e79"/>
+                        <circle cx="188" cy="90" r="20" fill="#1f4e79"/>
+                        <path d="M98 128c12 10 30 16 44 16s32-6 44-16" stroke="#5c8fbf" stroke-width="8" fill="none" stroke-linecap="round"/>
+                    </svg>
+                    <div class="card-content">
+                        <h3>Histórias que inspiram</h3>
+                        <p>Com apoio, educação e recursos adequados, muitas pessoas com deficiência visual conquistam espaços acadêmicos, profissionais e sociais com brilho próprio.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="highlight">
+                <div>
+                    <h2>Uma visão mais humana da ciência</h2>
+                    <p>Quando a tecnologia e a empatia caminham juntas, a óptica deixa de ser apenas um campo clínico e passa a ser um instrumento de pertencimento, oportunidade e dignidade.</p>
+                </div>
+                <div>
+                    <strong>Alguns pilares desse universo:</strong>
+                    <ul>
+                        <li>Diagnóstico e acompanhamento visual</li>
+                        <li>Uso de lentes e recursos de apoio</li>
+                        <li>Educação inclusiva e acessibilidade</li>
+                        <li>Valorização da autonomia da pessoa</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Projeto de blog criado com foco em educação, inclusão e estética visual.</p>
+            <p style="color: rgba(0, 0 ,0, 0.1)">by Lucas M. - Aprende Krl é assim q faz</p>
+        </footer>
+    </div>
+</body>
+</html>
